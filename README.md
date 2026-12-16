@@ -4,9 +4,9 @@ World markets in one place: a 3D globe, sectors, a watchlist with technical indi
 
 ![Markets](docs/markets.png)
 
-- **Markets:** a globe coloured by each country's shares, a sector heatmap, asset classes and investment themes, over any period from one day to five years.
-- **Symbol pages:** price as a line or candles, moving averages, Bollinger bands, RSI and MACD, each explained in a sentence. Analyst price targets, ratings and news. Any symbol can be divided by another to compare them.
-- **Watchlist and portfolio:** your own lists, kept in your browser.
+- **Markets.** A globe coloured by each country's shares, a sector heatmap, asset classes and investment themes, over any period from one day to five years.
+- **Symbol pages.** Price as a line or candles, moving averages, Bollinger bands, RSI and MACD, each explained in a sentence. Analyst price targets, ratings and news. Any symbol can be divided by another to compare them.
+- **Watchlist and portfolio.** Your own lists, kept in your browser.
 
 | Symbol page | Portfolio |
 | --- | --- |
