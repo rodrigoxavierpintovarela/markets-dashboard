@@ -1,0 +1,106 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --font-sans: "Hanken Grotesk Variable", ui-sans-serif, system-ui, sans-serif;
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 10px;
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--foreground);
+  --color-popover: var(--card);
+  --color-popover-foreground: var(--foreground);
+  --color-primary: var(--foreground);
+  --color-primary-foreground: var(--background);
+  --color-secondary: var(--soft);
+  --color-secondary-foreground: var(--foreground);
+  --color-muted: var(--soft);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--soft);
+  --color-accent-foreground: var(--foreground);
+  --color-destructive: var(--down);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--foreground);
+  --color-soft: var(--soft);
+  --color-up: var(--up);
+  --color-down: var(--down);
+  --ease-out: cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+:root {
+  color-scheme: light;
+  --background: oklch(1 0 0);
+  --foreground: oklch(0.19 0.008 255);
+  --card: oklch(1 0 0);
+  --muted-foreground: oklch(0.48 0.012 255);
+  --soft: oklch(0.957 0.003 255);
+  --border: oklch(0.895 0.005 255);
+  --input: oklch(0.64 0.01 255);
+  --up: oklch(0.5 0.12 155);
+  --down: oklch(0.53 0.19 26);
+}
+
+.dark {
+  color-scheme: dark;
+  --background: oklch(0.17 0.008 255);
+  --foreground: oklch(0.95 0.004 255);
+  --card: oklch(0.2 0.009 255);
+  --muted-foreground: oklch(0.72 0.01 255);
+  --soft: oklch(0.255 0.01 255);
+  --border: oklch(0.3 0.01 255);
+  --input: oklch(0.52 0.012 255);
+  --up: oklch(0.77 0.15 155);
+  --down: oklch(0.73 0.155 25);
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  html {
+    -webkit-tap-highlight-color: transparent;
+    scrollbar-color: var(--input) transparent;
+  }
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+    font-variant-numeric: tabular-nums;
+  }
+  ::selection {
+    background: var(--foreground);
+    color: var(--background);
+  }
+  button,
+  a,
+  label {
+    touch-action: manipulation;
+  }
+  button:not(:disabled),
+  [role="button"],
+  [cmdk-item] {
+    cursor: pointer;
+  }
+  :focus-visible {
+    outline: 2px solid var(--foreground);
+    outline-offset: 2px;
+  }
+}
+
+@utility pb-safe {
+  padding-bottom: env(safe-area-inset-bottom);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  ::before,
+  ::after {
+    animation-duration: 1ms !important;
+    animation-delay: 0ms !important;
+    transition-duration: 1ms !important;
+    scroll-behavior: auto !important;
+  }
+}
