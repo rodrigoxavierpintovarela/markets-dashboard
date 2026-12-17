@@ -49,4 +49,8 @@ React, Vite, TypeScript, Tailwind CSS, shadcn/ui, Three.js with react-globe.gl, 
 
 ## Who built it
 
-Varela.
+I built it alone.
+
+## Licence
+
+[MIT](LICENSE). You can reuse the code if you keep the copyright notice.
