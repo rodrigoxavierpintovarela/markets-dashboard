@@ -49,7 +49,7 @@ React, Vite, TypeScript, Tailwind CSS, shadcn/ui, Three.js with react-globe.gl, 
 
 ## Who built it
 
-I built it alone.
+A personal project.
 
 ## Licence
 
